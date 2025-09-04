@@ -20,7 +20,7 @@ namespace Farmacorp.PosExpress.Infrastructure.Persistence
 
         public DbSet<Venta> Ventas => Set<Venta>();
 
-        protected override void OModelCreating(ModelBuilder modelBuilder)
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfiguration(new ProductoConfig());
             modelBuilder.ApplyConfiguration(new CategoriaConfig());
